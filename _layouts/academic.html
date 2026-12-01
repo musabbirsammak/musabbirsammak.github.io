@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="{{ site.locale | slice: 0,2 | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign page_title = page.title | default: '' | strip_html %}
+  <title>{% if page_title != '' %}{{ page_title }} | {% endif %}{{ site.name }}</title>
+  <meta name="description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+  <meta name="author" content="{{ site.name }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{% if page_title != '' %}{{ page_title }} | {% endif %}{{ site.name }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/images/profile.jpg' | absolute_url }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+  <link rel="manifest" href="{{ '/images/manifest.json' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.name }}</a>
+      <nav class="site-nav" aria-label="Main">
+        {% for link in site.data.navigation.main %}
+          {% assign current = false %}
+          {% if link.url == '/' %}
+            {% if page.url == '/' %}{% assign current = true %}{% endif %}
+          {% elsif page.url contains link.url %}
+            {% assign current = true %}
+          {% elsif link.url == '/writing/' and page.collection == 'posts' %}
+            {% assign current = true %}
+          {% elsif link.url == '/publications/' and page.collection == 'publications' %}
+            {% assign current = true %}
+          {% endif %}
+          <a href="{{ link.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap page">
+    {% if page.title and page.title != '' and page.layout != 'publication' and page.layout != 'post' %}
+      <h1 class="page__title">{{ page.title }}</h1>
+    {% endif %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span>&copy; {{ site.time | date: '%Y' }} {{ site.name }} &middot; {{ site.author.location }}</span>
+      <span class="site-footer__links">
+        {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+        {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}">Google Scholar</a>{% endif %}
+        {% if site.author.researchgate %}<a href="{{ site.author.researchgate }}">ResearchGate</a>{% endif %}
+        {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+        {% if site.author.twitter %}<a href="https://x.com/{{ site.author.twitter }}">X</a>{% endif %}
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

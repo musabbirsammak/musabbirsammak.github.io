@@ -1,0 +1,16 @@
+---
+layout: academic
+title: Writing
+permalink: /writing/
+description: "Essays on education, science and AI."
+redirect_from:
+  - /year-archive/
+---
+
+<p>Essays on education, science and AI.</p>
+
+<ul class="dated">
+  {% for post in site.posts %}
+  <li><span class="when">{{ post.date | date: '%b %Y' }}</span><span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span></li>
+  {% endfor %}
+</ul>

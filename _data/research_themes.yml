@@ -1,0 +1,27 @@
+# Themes for the Publications page, in display order.
+# Each publication in _publications/ sets `theme:` to one of these ids.
+
+- id: xai
+  title: "Explainable models for health risk"
+  text: >-
+    A risk score is only useful if a clinician can see what drives it. These studies pair
+    gradient-boosted models with <u>Shapley additive explanations (SHAP)</u>, so each prediction
+    comes with ranked, checkable risk factors, and report the precision and recall that class
+    imbalance allows rather than accuracy alone.
+
+- id: imaging
+  title: "Medical image classification"
+  text: >-
+    <u>Transfer learning</u> lets small clinical datasets borrow from large pretrained networks.
+    We compared fine-tuned convolutional networks for skin and eye disease, including
+    lightweight models that could run where specialists are scarce.
+
+- id: society
+  title: "Computer vision for sustainability and public health"
+  text: >-
+    Detecting roof shapes in <u>drone imagery</u> to plan rooftop solar, and recognising mask use
+    in Bangladeshi news footage during the COVID-19 pandemic.
+
+- id: other
+  title: "Other work"
+  text: ""

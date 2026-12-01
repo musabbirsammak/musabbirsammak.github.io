@@ -1,0 +1,12 @@
+{% comment %} One publication as an indented reference. Pass pub=... {% endcomment %}
+{% assign p = include.pub %}
+<p class="reference">
+  <a class="reference__title" href="{{ p.url | relative_url }}">{{ p.title }}</a>.<br>
+  {% if p.authors %}{{ p.authors }}. {% endif %}<i>{{ p.venue }}</i>{% if p.details and p.details != '' %}, {{ p.details }}{% endif %}, {{ p.date | date: '%Y' }}.<br>
+  <span class="reference__links">
+    {% if p.paperurl %}<a href="{{ p.paperurl }}">Paper</a>{% endif %}
+    {% if p.doi and p.doi != '' %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+    {% if p.bibtexurl %}<a href="{{ p.bibtexurl | remove_first: '..' | relative_url }}">BibTeX</a>{% endif %}
+    {% if p.codeurl %}<a href="{{ p.codeurl }}">Code</a>{% endif %}
+  </span>
+</p>

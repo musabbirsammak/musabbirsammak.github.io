@@ -1,0 +1,205 @@
+/* Academic theme for musabbirsammak.github.io
+   One narrow reading column, serif headings, quiet colour, no animation.
+   Change the fonts or colours here; every page uses these variables. */
+
+:root {
+  --font-head: "Merriweather", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* For an all-serif, newspaper-like body, use instead:
+     --font-body: "Merriweather", Georgia, serif; */
+
+  --bg: #ffffff;
+  --ink: #1f2328;
+  --muted: #5f6670;
+  --navy: #163a63;        /* headings, site title, navigation */
+  --link: #1c5a96;
+  --rule: #c9b27c;        /* thin accent rules */
+  --hair: #e5e7eb;
+  --footer-bg: #f5f3ec;
+
+  --measure: 820px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171b;
+    --ink: #e6e6e3;
+    --muted: #a3a8af;
+    --navy: #a9c6ea;
+    --link: #8fc0f2;
+    --rule: #8c7a52;
+    --hair: #2a2f36;
+    --footer-bg: #1b1f24;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+}
+
+img { max-width: 100%; height: auto; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Header ---------- */
+.masthead { border-bottom: 1px solid var(--hair); }
+.masthead__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  padding-top: 1.4rem;
+  padding-bottom: 1rem;
+}
+.site-title {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.45rem;
+  color: var(--navy);
+  letter-spacing: -.01em;
+}
+.site-title:hover { text-decoration: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; }
+.site-nav a { color: var(--navy); font-size: .95rem; font-weight: 500; padding: .2rem 0; }
+.site-nav a[aria-current="page"] { border-bottom: 2px solid var(--rule); }
+.site-nav a:hover { text-decoration: none; border-bottom: 2px solid var(--hair); }
+
+/* ---------- Page ---------- */
+.page { padding-top: 2.2rem; padding-bottom: 3.5rem; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-head);
+  color: var(--navy);
+  font-weight: 700;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.page__title { font-size: 1.85rem; margin: 0 0 1rem; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 .6rem; }
+h3 { font-size: 1.08rem; margin: 1.6rem 0 .35rem; }
+p { margin: .6rem 0; }
+ul { padding-left: 1.2rem; }
+li { margin: .3rem 0; }
+
+hr {
+  border: 0;
+  border-top: 2px solid var(--rule);
+  margin: 2rem 0;
+}
+
+.lede { font-size: 1.12rem; line-height: 1.6; }
+.muted { color: var(--muted); }
+.eyebrow { margin: 0 0 .4rem; font-size: .9rem; }
+
+/* ---------- Home intro ---------- */
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 2rem;
+  align-items: center;
+}
+.intro__photo {
+  width: 200px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+.thesis {
+  font-family: var(--font-head);
+  font-size: 1.35rem;
+  line-height: 1.45;
+  color: var(--navy);
+  margin: 0 0 .8rem;
+}
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2.2rem;
+}
+.two-col h3 { margin-top: .8rem; }
+
+/* ---------- References (publications) ---------- */
+.reference {
+  font-size: .9rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: .9rem 0 .9rem 1.5rem;
+}
+.reference b { color: var(--ink); font-weight: 600; }
+.reference__title { color: var(--ink); font-weight: 600; }
+.reference__links { display: inline-flex; flex-wrap: wrap; gap: .2rem .9rem; font-size: .85rem; }
+.reference__links a { color: var(--link); }
+.pub-meta { color: var(--muted); font-size: .95rem; }
+.pub-meta b { color: var(--ink); }
+.summary { border-left: 2px solid var(--rule); padding-left: 1rem; margin: 1.6rem 0; }
+.summary h2 { margin-top: 0; font-size: 1.05rem; }
+.abstract { font-size: .97rem; }
+
+/* ---------- Lists with dates (CV, teaching, writing) ---------- */
+.dated { list-style: none; padding: 0; margin: .6rem 0; }
+.dated li {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: .45rem 0;
+  border-top: 1px solid var(--hair);
+  margin: 0;
+}
+.dated li:last-child { border-bottom: 1px solid var(--hair); }
+.dated .when { color: var(--muted); font-size: .92rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dated .where { display: block; color: var(--muted); font-size: .9rem; }
+
+.note {
+  font-size: .9rem;
+  color: var(--muted);
+  border: 1px dashed var(--hair);
+  padding: .6rem .8rem;
+}
+
+/* ---------- Posts ---------- */
+.post__date { color: var(--muted); font-size: .92rem; margin-top: -.5rem; }
+.post p { font-size: 1.02rem; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--footer-bg); border-top: 1px solid var(--hair); }
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  padding-top: 1.2rem;
+  padding-bottom: 1.4rem;
+  font-size: .88rem;
+  color: var(--muted);
+}
+.site-footer__links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 640px) {
+  html { font-size: 15px; }
+  .intro { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .intro__photo { width: 150px; order: -1; }
+  .two-col { grid-template-columns: minmax(0, 1fr); }
+  .dated li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .reference { margin-left: .8rem; }
+  .page__title { font-size: 1.6rem; }
+}

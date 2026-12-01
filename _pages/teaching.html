@@ -1,12 +1,36 @@
 ---
-layout: archive
-title: "Teaching"
+layout: academic
+title: Teaching
 permalink: /teaching/
-author_profile: true
+description: "Theory-first, native-language and sustainable AI education."
 ---
 
-{% include base_path %}
+<p class="lede">I teach statistics and machine learning <b>theory first</b>, because a student who knows why a method works can see where it will fail.</p>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<h2>What I am working toward</h2>
+<div class="two-col">
+  <div>
+    <h3>AI in the mother tongue</h3>
+    <p>Lecture notes, worked examples and assessments in Bangla, so that language is not the first barrier to a technical subject.</p>
+  </div>
+  <div>
+    <h3>Sustainable AI education</h3>
+    <p>Coursework that runs on a laptop or a free notebook, so a department can keep teaching it without new hardware.</p>
+  </div>
+</div>
+<p>I wrote about why theory matters in
+{% assign essay = site.posts | first %}{% if essay %}<a href="{{ essay.url | relative_url }}">{{ essay.title }}</a>{% else %}an essay{% endif %}.</p>
+
+<h2>Courses</h2>
+<p class="muted">Department of Software Engineering, Daffodil International University</p>
+<ul class="dated">
+  <li><span class="when">2026–now</span><span>Statistics</span></li>
+  {% assign courses = site.teaching | sort: 'date' | reverse %}
+  {% for c in courses %}
+  <li><span class="when">2022–2025</span><span>{% if c.link %}<a href="{{ c.link }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}<span class="where">{{ c.type }}, Data Science major</span></span></li>
+  {% endfor %}
+  <li><span class="when">2022–2025</span><span>Deep Learning<span class="where">Undergraduate course, Data Science major</span></span></li>
+</ul>
+
+<h2>Supervision and service</h2>
+<p>Bachelor's thesis supervision in the Data Science major since 2022; member of the department's exam committee and class routine committee.</p>

@@ -1,64 +1,56 @@
 ---
+layout: academic
 permalink: /
 title: ""
-author_profile: true
-redirect_from: 
+description: "Musabbir Hasan Sammak: trustworthy computer vision for science and medicine, and AI education students can learn in their own language."
+redirect_from:
   - /about/
   - /about.html
 ---
-# ⏳ Experience & Education Timeline
 
-<div class="timeline">
-
-  <div class="timeline-item">
-    <span class="timeline-date">September 2026 — Present</span>
-    <p class="timeline-title">Lecturer (Senior Scale) at Department of Software Engineering</p>
-    <span class="timeline-location"><h1><a target="_balnk" href="https://daffodilvarsity.edu.bd/department/swe">Daffodil International University</a></h1></span>
-    <span class="timeline-date">Dhaka, Bangladesh</span>
-    <div class="timeline-content">
-      Teaching Statistics 101.
-    </div>
+<div class="intro">
+  <div>
+    <p class="lede">I am a Lecturer (Senior Scale) in the Department of Software Engineering at <a href="https://daffodilvarsity.edu.bd/department/swe">Daffodil International University</a>, Dhaka. I work on <b>computer vision that scientists and clinicians can trust</b>, and on <b>AI education</b> that students in Bangladesh can learn in their own language.</p>
+    <p>My research centres on images that carry evidence: microscope fields, clinical photographs, aerial surveys. I care less about the headline accuracy than about whether anyone should believe the answer: which features drove a decision, where the model fails, and how a domain expert can check it.</p>
+    <p>My training runs from biotechnology and genetic engineering, through data science, to graduate coursework in quantitative biology at the University of Milan.</p>
   </div>
-
-  <div class="timeline-item">
-    <span class="timeline-date">October, 2025 — September 2026</span>
-    <p class="timeline-title">M.Sc. in Quantitative Biology</p>
-    <span class="timeline-location"><h1><a target="_balnk" href="https://qbio.cdl.unimi.it/en">University of Milan</a></h1></span>
-    <span class="timeline-date">Milan, Italy | Avg. Score: 28.36/30 (33 ECTS) | Dropped Out</span>
-    <div class="timeline-content">
-      <b>Courses Attended:</b> Mathematical Modeling, Programming in Python, Cell Biophysics, Imaging in Live Cells, Spectroscopy.
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <span class="timeline-date">January 2022 — September 2025</span>
-    <p class="timeline-title">Lecturer (Senior Scale) at Department of Software Engineering</p>
-    <span class="timeline-location"><h1><a target="_balnk" href="https://daffodilvarsity.edu.bd/department/swe">Daffodil International University</a></h1></span>
-    <span class="timeline-date">Dhaka, Bangladesh</span>
-    <div class="timeline-content">
-      Taught & developed curriculum for Statistics, Machine Learning, and Deep Learning for the Major in Data Science program, supervised bachelor's thesis, performed administrative duties as member of the exam committee and class routine committee for the department.
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <span class="timeline-date">September, 2019 — August 2021</span>
-    <p class="timeline-title">M.Sc. in Data Science and Analytics</p>
-    <span class="timeline-location"><h1><a target="_balnk" href="https://cs.usm.my/index.php/admissions-academics/postgraduate/master-of-data-science-coursework-mode">Universiti Sains Malaysia</a></h1></span>
-    <span class="timeline-date">Penang, Malaysia | CGPA: 3.61/4.00</span>
-    <div class="timeline-content">
-      <b>Courses Attended:</b> Principles of Data Science, Machine Learning, Multimodal Information Retrieval, Data Visualization, Big Data Infrastructure & Management, Social Media and Consumer Behavioural Analytics, Digital Forensics.
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <span class="timeline-date">January, 2012 — November 2018</span>
-    <p class="timeline-title">B.Sc. in Biotechnology and Genetic Engineering</p>
-    <span class="timeline-location"><h1><a target="_balnk" href="https://mbstu.ac.bd/">Mawlana Bhashani Science and Technology University</a></h1></span>
-    <span class="timeline-date">Tangail, Bangladesh | CGPA: 3.02/4.00</span>
-    <div class="timeline-content">
-      <b>Courses Attended:</b> Biochemistry, Cell Biology, Molecular Biology, Microbiology, Genetics, Human Physiology, Immunology, Virology & Oncology, Metabolism, Enzymology, Plant Physiology, Plant Tissue Culture, Plant Genetic Engineering, Recombinant DNA Technology, etc.
-    </div>
-  </div>
-
-
+  <img class="intro__photo" src="{{ '/images/profile-square.jpg' | relative_url }}" alt="Portrait of Musabbir Hasan Sammak">
 </div>
+
+<hr>
+
+<h2>Understanding before accuracy</h2>
+
+<p class="thesis">My work asks one question of two audiences: can the person relying on an AI system see why it works?</p>
+
+<div class="two-col">
+  <div>
+    <h3>In research</h3>
+    <p>A model that cannot explain itself is not ready for a laboratory or a clinic. I build explainable vision and risk models, and I am moving toward <b>microscopy image analysis</b>, where every measurement should be one a biologist can audit. <a href="{{ '/research/' | relative_url }}">Research</a></p>
+  </div>
+  <div>
+    <h3>In teaching</h3>
+    <p>A subject students cannot learn in their own language, on the computers their university can afford, is not yet theirs. I teach statistics and machine learning <b>theory first</b>, and I am developing <b>Bangla-language, low-compute</b> AI courses. <a href="{{ '/teaching/' | relative_url }}">Teaching</a></p>
+  </div>
+</div>
+
+<h2>Recent</h2>
+<ul class="dated">
+  {% assign latest_post = site.posts | first %}
+  {% if latest_post %}
+  <li><span class="when">{{ latest_post.date | date: '%b %Y' }}</span><span>Essay: <a href="{{ latest_post.url | relative_url }}">{{ latest_post.title }}</a></span></li>
+  {% endif %}
+  {% assign latest_pubs = site.publications | sort: 'date' | reverse %}
+  {% for p in latest_pubs limit: 2 %}
+  <li><span class="when">{{ p.date | date: '%b %Y' }}</span><span>Paper: <a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="where">{{ p.venue }}</span></span></li>
+  {% endfor %}
+</ul>
+
+<h2>Where to find me</h2>
+<p>
+  <a href="{{ site.author.googlescholar }}">Google Scholar</a> &middot;
+  <a href="{{ site.author.researchgate }}">ResearchGate</a> &middot;
+  <a href="https://github.com/{{ site.author.github }}">GitHub</a> &middot;
+  <a href="https://x.com/{{ site.author.twitter }}">X</a>
+</p>
+<p>Students interested in a thesis on interpretable image analysis or AI education, and researchers looking to collaborate, are welcome to get in touch.</p>

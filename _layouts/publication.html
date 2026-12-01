@@ -1,0 +1,25 @@
+---
+layout: academic
+---
+<p class="eyebrow"><a href="{{ '/publications/' | relative_url }}">Publications</a></p>
+<h1 class="page__title">{{ page.title }}</h1>
+<p class="pub-meta">
+  {% if page.authors %}{{ page.authors }}<br>{% endif %}
+  <i>{{ page.venue }}</i>{% if page.details and page.details != '' %}, {{ page.details }}{% endif %}, {{ page.date | date: '%B %Y' }}
+</p>
+<p class="reference__links">
+  {% if page.paperurl %}<a href="{{ page.paperurl }}">Paper</a>{% endif %}
+  {% if page.doi and page.doi != '' %}<a href="https://doi.org/{{ page.doi }}">DOI</a>{% endif %}
+  {% if page.bibtexurl %}<a href="{{ page.bibtexurl | remove_first: '..' | relative_url }}">BibTeX</a>{% endif %}
+  {% if page.codeurl %}<a href="{{ page.codeurl }}">Code</a>{% endif %}
+</p>
+{% if page.excerpt %}
+<div class="summary">
+  <h2>In brief</h2>
+  {{ page.excerpt | markdownify }}
+</div>
+{% endif %}
+<h2>Abstract</h2>
+<div class="abstract">
+{{ content }}
+</div>

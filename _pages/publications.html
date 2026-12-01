@@ -1,54 +1,22 @@
 ---
-layout: archive
-title: "Publications"
+layout: academic
+title: Publications
 permalink: /publications/
-author_profile: true
+description: "Publications by Musabbir Hasan Sammak, grouped by research theme."
 ---
 
-{% include base_path %}
+<p>Papers I have (co-)authored, grouped by theme. A complete, up-to-date list is on
+<a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
 
-<div class="timeline">
-
-{% if site.publication_category %}
-  {% for category in site.publication_category %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      
-      <div class="timeline-item">
-        <span class="timeline-date">{{ post.date | date: "%B, %Y" }} | {{ post.venue }}</span>
-        <p class="timeline-title">
-          <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
-        </p>
-        
-        <div class="timeline-content">
-          {% if post.excerpt %}
-            <p>{{ post.excerpt | markdownify | strip_html }}</p>
-          {% endif %}
-        </div>
-      </div>
-
+{% assign pubs = site.publications | sort: 'date' | reverse %}
+{% for theme in site.data.research_themes %}
+  {% assign group = pubs | where: 'theme', theme.id %}
+  {% if group.size > 0 %}
+    <hr>
+    <h2 id="{{ theme.id }}">{{ theme.title }}</h2>
+    {% if theme.text != '' %}<p>{{ theme.text }}</p>{% endif %}
+    {% for p in group %}
+      {% include academic/reference.html pub=p %}
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    <div class="timeline-item">
-      <span class="timeline-date">{{ post.date | date: "%B, %Y" }} | {{ post.venue }}</span>
-      <p class="timeline-title">
-        <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
-      </p>
-      <div class="timeline-content">
-        {% if post.excerpt %}
-          <p>{{ post.excerpt | markdownify | strip_html }}</p>
-        {% endif %}
-      </div>
-    </div>
-  {% endfor %}
-{% endif %}
-</div>
+  {% endif %}
+{% endfor %}

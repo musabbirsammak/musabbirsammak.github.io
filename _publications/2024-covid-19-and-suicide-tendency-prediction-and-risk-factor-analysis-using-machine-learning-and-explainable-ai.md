@@ -10,6 +10,10 @@ slidesurl:
 paperurl: 'https://publications.eai.eu/index.php/phat/article/view/3070'
 citation:
 bibtexurl: '../files/publications/bibtex/covid-19-and-suicide-tendency-prediction-and-risk-factor-analysis-using-machine-learning-and-explainable-ai.bib'
+authors: 'K.B.M.B. Biplob, <b>M.H. Sammak</b>, A.K. Bitto, I. Mahmud'
+doi: '10.4108/eetpht.10.3070'
+theme: xai
+details: '10'
 ---
 
 INTRODUCTION: Pandemics and epidemics have frequently led to a significant increase in the suicide rate in affected regions. However, these unnecessary deaths can be prevented by identifying the risk factors and intervening earlier with those at risk. Numerous empirical studies have exhaustively documented multiple suicide risk factors. In addition, many evidence-based approaches have employed machine learning models to diagnose vulnerable groups, a task that would otherwise be challenging if only human cognition were employed. To date, to the best of our knowledge, no research has been conducted on COVID-19-related suicide prediction.
