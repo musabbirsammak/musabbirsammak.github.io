@@ -40,7 +40,7 @@ redirect_from:
 
   <div>
     <h3>In teaching</h3>
-    <p>A student who accepts every AI answer has not learned the subject. I teach statistics and machine learning theory first, and I have students argue with AI instead of copying from it, reasoning a model out of a wrong answer.
+    <p>A student who accepts every AI answer has not learned the subject. I teach statistics and machine learning theory first, and I have students argue with AI instead of copying from it, reasoning a model out of a wrong answer.</p>
   </div>
 
   <div>
