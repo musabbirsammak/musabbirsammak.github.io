@@ -1,6 +1,12 @@
 # Themes for the Publications page, in display order.
 # Each publication in _publications/ sets `theme:` to one of these ids.
 
+- id: microscopy
+  title: "Microscopy image analysis"
+  text: >-
+    Reading the structure of single molecules from <u>atomic force microscopy</u> images, and
+    testing whether automated methods still work on imaging sessions they have never seen.
+
 - id: xai
   title: "Explainable models for health risk"
   text: >-

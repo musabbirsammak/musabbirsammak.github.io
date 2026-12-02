@@ -10,27 +10,42 @@ redirect_from:
 
 <div class="intro">
   <div>
-    <p class="lede">I am a Lecturer (Senior Scale) in the Department of Software Engineering at <a href="https://daffodilvarsity.edu.bd/department/swe">Daffodil International University</a>, Dhaka. I work on <b>computer vision that scientists and clinicians can trust</b>, and on <b>AI education</b> that students in Bangladesh can learn in their own language.</p>
-    <p>My research centres on images that carry evidence: microscope fields, clinical photographs, aerial surveys. I care less about the headline accuracy than about whether anyone should believe the answer: which features drove a decision, where the model fails, and how a domain expert can check it.</p>
-    <p>My training runs from biotechnology and genetic engineering, through data science, to graduate coursework in quantitative biology at the University of Milan.</p>
+    <p class="lede">I am a Senior Lecturer in the Department of Software Engineering at <a href="https://daffodilvarsity.edu.bd/department/swe">Daffodil International University</a>, Dhaka. My work, in research and in teaching, keeps returning to one question of how do people come to trust AI, and how do they learn to question it?</p>
+
+    <ul class="lede" style="list-style: none; padding: 0; margin: 0.75rem 0 1.25rem;">
+      <li style="display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.6rem;"><span aria-hidden="true" style="flex-shrink: 0;">🔬</span><span>In the laboratory, the question is whether a biologist can check what a model claims to see in a microscope image.</span></li>
+      <li style="display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.6rem;"><span aria-hidden="true" style="flex-shrink: 0;">🧑‍🏫</span><span>In the classroom, it is whether students who now ask a chatbot before they ask me can tell when it is wrong.</span></li>
+      <li style="display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.6rem;"><span aria-hidden="true" style="flex-shrink: 0;">🌱</span><span>Beyond both lies a question of sustainability, whether children and students can grow up learning with AI without giving up their own thinking, whether teachers can adapt as the subjects they teach change, and whether all of this can happen in the language people think in, not only in English.</span></li>
+    </ul>
   </div>
   <img class="intro__photo" src="{{ '/images/profile-square.jpg' | relative_url }}" alt="Portrait of Musabbir Hasan Sammak">
 </div>
 
 <hr>
 
-<h2>Understanding before accuracy</h2>
+<h2>Understanding Before Accuracy</h2>
 
-<p class="thesis">My work asks one question of two audiences: can the person relying on an AI system see why it works?</p>
+<p class="thesis">Here is what that question looks like in practice</p>
 
 <div class="two-col">
   <div>
     <h3>In research</h3>
-    <p>A model that cannot explain itself is not ready for a laboratory or a clinic. I build explainable vision and risk models, and I am moving toward <b>microscopy image analysis</b>, where every measurement should be one a biologist can audit. <a href="{{ '/research/' | relative_url }}">Research</a></p>
+    <p>A model that cannot explain itself is not ready for a laboratory or a clinic. I build explainable vision and risk models, and I am moving toward microscopy image analysis, where every measurement should be one a biologist can audit.</p>
   </div>
+
+  <div>
+    <h3>In their own language</h3>
+    <p>A subject students cannot learn in their own language, on the computers their university can afford, is not yet theirs. I write open, Bangla-language, low-compute course material for AI subjects.</p>
+  </div>
+
   <div>
     <h3>In teaching</h3>
-    <p>A subject students cannot learn in their own language, on the computers their university can afford, is not yet theirs. I teach statistics and machine learning <b>theory first</b>, and I am developing <b>Bangla-language, low-compute</b> AI courses. <a href="{{ '/teaching/' | relative_url }}">Teaching</a></p>
+    <p>A student who accepts every AI answer has not learned the subject. I teach statistics and machine learning theory first, and I have students argue with AI instead of copying from it, reasoning a model out of a wrong answer. I collect their feedback and data to study how this shapes learning. A subject students cannot learn in their own language, on the computers their university can afford, is not yet theirs, so I also write open, Bangla-language, low-compute course material for AI subjects.</p>
+  </div>
+
+  <div>
+    <h3>Beyond the classroom</h3>
+    <p>When curricula change to keep up with AI, teachers whose courses disappear need a path forward too. I developed the curriculum for our Data Science major and serve on my department's accreditation, exam and thesis committees, so I see curriculum change from the inside. I work on how faculty can move into new subjects as AI reshapes what we teach, and on making that change something teachers help shape rather than simply receive.</p>
   </div>
 </div>
 
