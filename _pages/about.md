@@ -51,13 +51,16 @@ redirect_from:
 
 <h2>Recent</h2>
 <ul class="dated">
-  {% assign latest_post = site.posts | first %}
-  {% if latest_post %}
-  <li><span class="when">{{ latest_post.date | date: '%b %Y' }}</span><span>Essay: <a href="{{ latest_post.url | relative_url }}">{{ latest_post.title }}</a></span></li>
-  {% endif %}
-  {% assign latest_pubs = site.publications | sort: 'date' | reverse %}
-  {% for p in latest_pubs limit: 2 %}
-  <li><span class="when">{{ p.date | date: '%b %Y' }}</span><span>Paper: <a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="where">{{ p.venue }}</span></span></li>
+  {% assign recent = site.posts | concat: site.publications | sort: 'date' | reverse %}
+  {% for item in recent limit: 3 %}
+    {% if item.collection == 'posts' %}
+      {% assign label = 'Essay' %}
+    {% elsif item.category == 'preprints' %}
+      {% assign label = 'Preprint' %}
+    {% else %}
+      {% assign label = 'Paper' %}
+    {% endif %}
+  <li><span class="when">{{ item.date | date: '%b %Y' }}</span><span>{{ label }}: <a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% if item.venue %} <span class="where">{{ item.venue }}</span>{% endif %}</span></li>
   {% endfor %}
 </ul>
 
