@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="intro">
   <div>
-    <p class="lede">I am a Senior Lecturer in the Department of Software Engineering at <a href="https://daffodilvarsity.edu.bd/department/swe" target="_blank">Daffodil International University</a>, Dhaka. My work, in research and in teaching, keeps returning to one question, how do people come to trust AI, and how do they learn to question it?</p>
+    <p class="lede">I am a Senior Lecturer in the Department of Software Engineering at <a href="https://daffodilvarsity.edu.bd/department/swe" target="_blank">Daffodil International University</a>, Dhaka. My work, in research and in teaching, keeps returning to one question, how people come to trust AI and how they learn to question it.</p>
 
     <ul class="lede" style="list-style: none; padding: 0; margin: 0.75rem 0 1.25rem;">
       <li style="display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.6rem;"><span aria-hidden="true" style="flex-shrink: 0;">🔬</span><span>In the laboratory, the question is whether a biologist can check what a model claims to see in a microscope image.</span></li>
