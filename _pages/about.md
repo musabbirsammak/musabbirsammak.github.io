@@ -40,12 +40,12 @@ redirect_from:
 
   <div>
     <h3>In teaching</h3>
-    <p>A student who accepts every AI answer has not learned the subject. I teach statistics and machine learning theory first, and I have students argue with AI instead of copying from it, reasoning a model out of a wrong answer. I collect their feedback and data to study how this shapes learning. A subject students cannot learn in their own language, on the computers their university can afford, is not yet theirs, so I also write open, Bangla-language, low-compute course material for AI subjects.</p>
+    <p>A student who accepts every AI answer has not learned the subject. I teach statistics and machine learning theory first, and I have students argue with AI instead of copying from it, reasoning a model out of a wrong answer.
   </div>
 
   <div>
     <h3>Beyond the classroom</h3>
-    <p>When curricula change to keep up with AI, teachers whose courses disappear need a path forward too. I developed the curriculum for our Data Science major and serve on my department's accreditation, exam and thesis committees, so I see curriculum change from the inside. I work on how faculty can move into new subjects as AI reshapes what we teach, and on making that change something teachers help shape rather than simply receive.</p>
+    <p>When curricula change to keep up with AI, teachers whose courses disappear need a path forward too. I work on how faculty can move into new subjects as AI reshapes what we teach, and on making that change something teachers help shape rather than simply receive.</p>
   </div>
 </div>
 
