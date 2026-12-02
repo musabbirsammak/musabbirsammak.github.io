@@ -49,7 +49,7 @@ redirect_from:
   </div>
 </div>
 
-<h2>Appointments and education</h2>
+<h2>Appointments and Education</h2>
 <ul class="dated">
   <li><span class="when">2026–now</span><span>Senior Lecturer, Department of Software Engineering<span class="where"><a href="https://daffodilvarsity.edu.bd/department/SWE" target="_blank">Daffodil International University</a>, Dhaka</span></span></li>
   <li><span class="when">2025–2026</span><span>Graduate Coursework Towards M.Sc. in Quantitative Biology (33 ECTS, Average 28.36/30)<span class="where"><a href="https://www.unimi.it/en/education/master-programme/quantitative-biology" target="_blank">University of Milan</a>, Italy</span></span></li>
