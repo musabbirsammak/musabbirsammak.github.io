@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="intro">
   <div>
-    <p class="lede">I am a Senior Lecturer in the Department of Software Engineering at <a href="https://daffodilvarsity.edu.bd/department/swe">Daffodil International University</a>, Dhaka. My work, in research and in teaching, keeps returning to one question of how do people come to trust AI, and how do they learn to question it?</p>
+    <p class="lede">I am a Senior Lecturer in the Department of Software Engineering at <a href="https://daffodilvarsity.edu.bd/department/swe" target="_blank">Daffodil International University</a>, Dhaka. My work, in research and in teaching, keeps returning to one question of how do people come to trust AI, and how do they learn to question it?</p>
 
     <ul class="lede" style="list-style: none; padding: 0; margin: 0.75rem 0 1.25rem;">
       <li style="display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.6rem;"><span aria-hidden="true" style="flex-shrink: 0;">🔬</span><span>In the laboratory, the question is whether a biologist can check what a model claims to see in a microscope image.</span></li>
@@ -49,6 +49,15 @@ redirect_from:
   </div>
 </div>
 
+<h2>Appointments and education</h2>
+<ul class="dated">
+  <li><span class="when">2026–now</span><span>Senior Lecturer, Department of Software Engineering<span class="where"><a href="https://daffodilvarsity.edu.bd/department/SWE" target="_blank">Daffodil International University</a>, Dhaka</span></span></li>
+  <li><span class="when">2025–2026</span><span>M.Sc. in Quantitative Biology (33 ECTS Completed, Average 28.36/30)<span class="where"><a href="https://www.unimi.it/en/education/master-programme/quantitative-biology" target="_blank">University of Milan</a>, Italy</span></span></li>
+  <li><span class="when">2022–2025</span><span>Senior Lecturer, Department of Software Engineering<span class="where"><a href="https://daffodilvarsity.edu.bd/department/SWE" target="_blank">Daffodil International University</a>, Dhaka</span></span></li>
+  <li><span class="when">2019–2021</span><span>M.Sc. in Data Science and Analytics (CGPA 3.61/4.00)<span class="where"><a href="https://cs.usm.my/index.php/admissions-academics/postgraduate/master-of-data-science-coursework-mode" target="_blank">Universiti Sains Malaysia</a>, Penang</span></span></li>
+  <li><span class="when">2012–2018</span><span>B.Sc. in Biotechnology and Genetic Engineering (CGPA 3.02/4.00)<span class="where"><a href="https://bge.mbstu.ac.bd/" target="_blank">Mawlana Bhashani Science and Technology University</a>, Tangail, Bangladesh</span></span></li>
+</ul>
+
 <h2>Recent</h2>
 <ul class="dated">
   {% assign recent = site.posts | concat: site.publications | sort: 'date' | reverse %}
@@ -66,9 +75,9 @@ redirect_from:
 
 <h2>Where to find me</h2>
 <p>
-  <a href="{{ site.author.googlescholar }}">Google Scholar</a> &middot;
-  <a href="{{ site.author.researchgate }}">ResearchGate</a> &middot;
-  <a href="https://github.com/{{ site.author.github }}">GitHub</a> &middot;
-  <a href="https://x.com/{{ site.author.twitter }}">X</a>
+  <a href="{{ site.author.googlescholar }}"  target="_blank">Google Scholar</a> &middot;
+  <a href="{{ site.author.researchgate }}" target="_blank">ResearchGate</a> &middot;
+  <a href="https://github.com/{{ site.author.github }}" target="_blank">GitHub</a> &middot;
+  <a href="https://x.com/{{ site.author.twitter }}" target="_blank">X</a>
 </p>
 <p>Students interested in a thesis on interpretable image analysis or AI education, and researchers looking to collaborate, are welcome to get in touch.</p>

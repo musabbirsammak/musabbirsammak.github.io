@@ -30,14 +30,3 @@ See [Publications]({{ '/publications/' | relative_url }}) for the papers behind 
 ## Research on AI education
 
 The same question, applied to learners. I am interested in how AI and data science can be taught **from theory first**, **in a student's native language**, and **sustainably**, with coursework that runs on modest hardware so that a department can keep teaching it. More on the [Teaching]({{ '/teaching/' | relative_url }}) page.
-
-<hr>
-
-## Appointments and education
-
-<ul class="dated">
-  <li><span class="when">2022–now</span><span>Lecturer (Senior Scale), Department of Software Engineering<span class="where">Daffodil International University, Dhaka</span></span></li>
-  <li><span class="when">2025–2026</span><span>Graduate coursework, M.Sc. Quantitative Biology (33 ECTS, average 28.36/30)<span class="where">University of Milan, Italy</span></span></li>
-  <li><span class="when">2019–2021</span><span>M.Sc. Data Science and Analytics (CGPA 3.61/4.00)<span class="where">Universiti Sains Malaysia, Penang</span></span></li>
-  <li><span class="when">2012–2018</span><span>B.Sc. Biotechnology and Genetic Engineering<span class="where">Mawlana Bhashani Science and Technology University, Tangail</span></span></li>
-</ul>
