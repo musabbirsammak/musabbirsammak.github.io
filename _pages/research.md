@@ -1,6 +1,6 @@
 ---
 layout: academic
-title: Research & Projects
+title: Ongoing Research & Projects
 permalink: /research/
 description: "Automated DNA knot identification in AFM images, and open tools for AI education, child development and learning in Bengali."
 ---

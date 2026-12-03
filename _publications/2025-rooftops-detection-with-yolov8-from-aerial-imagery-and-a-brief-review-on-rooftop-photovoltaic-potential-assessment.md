@@ -12,7 +12,7 @@ citation:
 bibtexurl: '../files/publications/bibtex/rooftops-detection-with-yolov8-from-aerial-imagery-and-a-brief-review-on-rooftop-photovoltaic-potential-assessment.bib'
 authors: 'M.S. Ahmed, M.S. Arman, N. Tasnim, M.H. Imran, <b>M.H. Sammak</b>, T. Bhuiyan'
 doi: ''
-theme: society
+theme: other
 details: '14 (3)'
 ---
 

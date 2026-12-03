@@ -2,13 +2,13 @@
 # Each publication in _publications/ sets `theme:` to one of these ids.
 
 - id: microscopy
-  title: "Microscopy image analysis"
+  title: "Trustworthy Microscopy Image Analysis"
   text: >-
     Reading the structure of single molecules from <u>atomic force microscopy</u> images, and
     testing whether automated methods still work on imaging sessions they have never seen.
 
 - id: xai
-  title: "Explainable models for health risk"
+  title: "Explainable Models for Health Risk"
   text: >-
     A risk score is only useful if a clinician can see what drives it. These studies pair
     gradient-boosted models with <u>Shapley additive explanations (SHAP)</u>, so each prediction
@@ -16,7 +16,7 @@
     imbalance allows rather than accuracy alone.
 
 - id: imaging
-  title: "Medical image classification"
+  title: "Medical Image Classification"
   text: >-
     <u>Transfer learning</u> lets small clinical datasets borrow from large pretrained networks.
     We compared fine-tuned convolutional networks for skin and eye disease, including
@@ -29,5 +29,5 @@
     in Bangladeshi news footage during the COVID-19 pandemic.
 
 - id: other
-  title: "Other work"
+  title: "Other Works"
   text: ""
