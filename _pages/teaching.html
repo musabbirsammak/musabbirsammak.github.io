@@ -5,32 +5,57 @@ permalink: /teaching/
 description: "Theory-first, native-language and sustainable AI education."
 ---
 
-<p class="lede">I teach statistics and machine learning <b>theory first</b>, because a student who knows why a method works can see where it will fail.</p>
-
-<h2>What I am working toward</h2>
-<div class="two-col">
-  <div>
-    <h3>AI in the mother tongue</h3>
-    <p>Lecture notes, worked examples and assessments in Bangla, so that language is not the first barrier to a technical subject.</p>
-  </div>
-  <div>
-    <h3>Sustainable AI education</h3>
-    <p>Coursework that runs on a laptop or a free notebook, so a department can keep teaching it without new hardware.</p>
-  </div>
-</div>
-<p>I wrote about why theory matters in
-{% assign essay = site.posts | first %}{% if essay %}<a href="{{ essay.url | relative_url }}">{{ essay.title }}</a>{% else %}an essay{% endif %}.</p>
-
 <h2>Courses</h2>
 <p class="muted">Department of Software Engineering, Daffodil International University</p>
 <ul class="dated">
-  <li><span class="when">2026–now</span><span>Statistics</span></li>
-  {% assign courses = site.teaching | sort: 'date' | reverse %}
-  {% for c in courses %}
-  <li><span class="when">2022–2025</span><span>{% if c.link %}<a href="{{ c.link }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}<span class="where">{{ c.type }}, Data Science major</span></span></li>
-  {% endfor %}
-  <li><span class="when">2022–2025</span><span>Deep Learning<span class="where">Undergraduate course, Data Science major</span></span></li>
+
+  <li><span class="when">Fall 2026</span><span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=38350" target="_blank">STA101 Statistics I</a><span class="where">195 students enrolled</span></span>
+  </span></li>
+
+  <li><span class="when">Summer 2025</span><span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=30756" target="_blank">DS411 Statistical Data Analysis</a><span class="where">55 students enrolled</span></span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=30759" target="_blank">SE544 Machine Learning Driven Data Analysis</a><span class="where">86 students enrolled</span></span>
+  </span></li>
+
+  <li><span class="when">Spring 2025</span><span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=28594" target="_blank">DS411 Statistical Data Analysis</a><span class="where">50 students enrolled</span></span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=28593" target="_blank">SE544 Introduction to Machine Learning</a><span class="where">106 students enrolled</span></span>
+  </span></li>
+
+  <li><span class="when">Fall 2024</span><span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=25619" target="_blank">SE544 Introduction to Machine Learning</a><span class="where">161 students enrolled</span></span>
+  </span></li>
+
+  <li><span class="when">Spring 2024</span><span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=24312" target="_blank">DS411 Statistical Data Analysis</a><span class="where">7 students enrolled</span></span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=24307" target="_blank">SE544 Introduction to Machine Learning</a><span class="where">53 students enrolled</span></span>
+  </span></li>
+
+  <li><span class="when">Fall 2023</span><span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=22150" target="_blank">DS411 Statistical Data Analysis</a><span class="where">25 students enrolled</span></span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=22153" target="_blank">SE544 Introduction to Machine Learning</a><span class="where">48 students enrolled</span></span>
+    <span style="display:block; margin-bottom:0.5rem;"><a href="https://elearn.daffodilvarsity.edu.bd/course/view.php?id=22152" target="_blank">SE444 Data Warehouse and Data Mining</a><span class="where">84 students enrolled</span></span>
+  </span></li>
+
 </ul>
 
-<h2>Supervision and service</h2>
-<p>Bachelor's thesis supervision in the Data Science major since 2022; member of the department's exam committee and class routine committee.</p>
+<br/>
+
+<h2>Online courses</h2>
+<ul class="dated">
+  <li><span class="when">MOOC</span><span><a href="https://goedu.ac/courses/machine-learning-unsupervised-course" target="_blank">Machine Learning: Unsupervised</a><span class="where">GoEdu</span></span></li>
+  <li><span class="when">MOOC</span><span><a href="https://iou.ac/course/machine-learning-best-practices-from-model-development-to-reporting-mNHk" target="_blank">Machine Learning Best Practices: From Model Development to Reporting</a><span class="where">International Open University</span></span></li>
+</ul>
+
+<br/>
+
+<h2>Thesis Supervision</h2>
+<p class="muted">B.Sc. in Software Engineering, Daffodil International University</p>
+<ul class="dated">
+  <li><span class="when">Fall 2026</span><span>Predicting Formation Energy and Band Gap with CGCNN: Graph Construction, Error Analysis and Efficiency<span class="where">Mahmuda Rahman Rupa</span></span></li>
+  <li><span class="when">Spring 2024</span><span>Quality Detection of River Fish in Bangladesh using Machine Learning<span class="where">Adrita Pyne</span></span></li>
+  <li><span class="when">Spring 2024</span><span>Bengali Speech to Text with Nilphamari Regional Dialects<span class="where">Preyanka Rani</span></span></li>
+  <li><span class="when">Fall 2023</span><span>Smart Mushroom Farming Utilizing the Internet of Robotic Things (IoRT) and Deep Learning to Classify Mushrooms as Edible, Inedible or Dangerous<span class="where">Md. Imtiaz Aftab Shadin</span></span></li>
+  <li><span class="when">Fall 2023</span><span>Cancer Molecular Subtype Classification using Gene Expression Data: A Deep Learning Approach<span class="where">Md. Jobayed Hossain Rabbi</span></span></li>
+</ul>
