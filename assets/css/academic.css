@@ -3,8 +3,8 @@
    Change the fonts or colours here; every page uses these variables. */
 
 :root {
-  --font-head: "Merriweather", Georgia, "Times New Roman", serif;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-head: "Ubuntu", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Ubuntu", system-ui, -apple-system, "Segoe UI", sans-serif;
   /* For an all-serif, newspaper-like body, use instead:
      --font-body: "Merriweather", Georgia, serif; */
 
