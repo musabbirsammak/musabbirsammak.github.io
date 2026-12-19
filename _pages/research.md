@@ -30,6 +30,8 @@ Voltage imaging can record the membrane potential of many neurons at once. Event
 - **Unrecorded neurons.** The method attributes input from unrecorded neurons to recorded ones, which is the normal case in voltage imaging.
 - **Real data.** Moving from simulations to membrane voltage extracted from fluorescence images.
 
+<hr>
+
 ## Refute
 
 <img src="{{ '/images/research/banner-refute.jpg' | relative_url }}" alt="Refute screenshots: a student arguing with the AI character, the teacher's class summary, and a student's result" style="width: 100%; border-radius: 8px; margin: 0.5rem 0 0.75rem;">
